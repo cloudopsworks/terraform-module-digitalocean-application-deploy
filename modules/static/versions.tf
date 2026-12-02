@@ -6,3 +6,13 @@
 #       WebSite: https://cloudops.works
 #     Distributed Under Apache v2.0 License
 #
+
+terraform {
+  required_version = ">= 1.9"
+  required_providers {
+    digitalocean = {
+      source  = "digitalocean/digitalocean"
+      version = ">= 2.109.0, < 3.0"
+    }
+  }
+}
