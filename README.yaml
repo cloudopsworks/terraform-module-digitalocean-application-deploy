@@ -24,7 +24,7 @@ usage: |-
   Configure the application environment's Blueprint deployment inputs rather than scaffolding a standalone stack from this repository root. Blueprint selects one of `//modules/kubernetes`, `//modules/appplatform`, or `//modules/static` and supplies the three Terraform inputs `release_name`, `settings`, and `artifact`. Pin the source to an approved release or commit; do not point a production Terragrunt configuration at a floating branch.
 
 quickstart: |-
-  Choose a target in the [target contracts](docs/targets.md) and provision its prerequisites outside the application state. DigitalOcean Functions, API Gateway policies, and device testing are unsupported. Provide cloud credentials to the Blueprint workflow through its secret inputs and supply the application artifact as a previous build output, not as configuration. Review the Terraform/OpenTofu plan for ownership boundaries before applying.
+  Choose a target in the [target contracts](docs/deployment-targets.md) and provision its prerequisites outside the application state. DigitalOcean Functions, API Gateway policies, and device testing are unsupported. Provide cloud credentials to the Blueprint workflow through its secret inputs and supply the application artifact as a previous build output, not as configuration. Review the Terraform/OpenTofu plan for ownership boundaries before applying.
 
 contributors:
   - name: "Cristian Beraha"
