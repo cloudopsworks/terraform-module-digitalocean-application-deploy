@@ -48,7 +48,9 @@ Blueprints select a target implementation, stage the build artifact, configure p
 
 
 
-Configure the application environment's Blueprint deployment inputs rather than scaffolding a standalone stack from this repository root. Blueprint selects one of `//modules/kubernetes`, `//modules/appplatform`, or `//modules/static` and supplies the three Terraform inputs `release_name`, `settings`, and `artifact`. Pin the source to an approved release or commit; do not point a production Terragrunt configuration at a floating branch.
+**Compatibility repository:** Existing pinned submodule paths below remain available. The Blueprint review branch uses independently versioned workload repositories: [terraform-module-digitalocean-app-platform-deploy](https://github.com/cloudopsworks/terraform-module-digitalocean-app-platform-deploy), [terraform-module-digitalocean-spaces-static-site-deploy](https://github.com/cloudopsworks/terraform-module-digitalocean-spaces-static-site-deploy), [terraform-module-digitalocean-doks-helm-deploy](https://github.com/cloudopsworks/terraform-module-digitalocean-doks-helm-deploy). For a Blueprint-managed deployment, update the source pin in the existing Terragrunt unit; do not create a second state or transfer ownership to a new unit.
+
+Configure the application environment's Blueprint deployment inputs rather than scaffolding a standalone stack from this repository root. Earlier Blueprint pins select one of `//modules/kubernetes`, `//modules/appplatform`, or `//modules/static` and supplies the three Terraform inputs `release_name`, `settings`, and `artifact`. Pin the source to an approved release or commit; do not point a production Terragrunt configuration at a floating branch.
 
 ## Quick Start
 
